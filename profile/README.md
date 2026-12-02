@@ -18,14 +18,6 @@ ao desenvolvimento de soluções tecnológicas.
 - Arquitetura de Sistemas
 - Automação e Tecnologia
 
-## 🛠️ Tecnologias
-
-Python | Java | Django | Spring Boot
-Docker | PostgreSQL | Git
-
-## 📂 Projetos
-
-Conheça nossos projetos e repositórios.
 
 ## 📫 Contato
 
